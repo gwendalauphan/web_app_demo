@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+
+{% block title %}{{ post.title }} — web_app_demo{% endblock %}
+
+{% block content %}
+  <article>
+    <h1>{{ post.title }}</h1>
+    <time datetime="{{ post.published_at|date:'c' }}">{{ post.published_at|date:"N j, Y" }}</time>
+    <div>{{ post.content|linebreaks }}</div>
+  </article>
+  <a href="{% url 'blog:list' %}">&larr; Back to blog</a>
+{% endblock %}

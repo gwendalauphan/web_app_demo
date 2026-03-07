@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+
+{% block title %}Home — web_app_demo{% endblock %}
+
+{% block content %}
+  <h1>Welcome to web_app_demo</h1>
+  <p>A Django web application built for Sight AI event purposes.</p>
+  <ul>
+    <li><a href="{% url 'about:index' %}">About</a></li>
+    <li><a href="{% url 'contact:index' %}">Contact</a></li>
+    <li><a href="{% url 'blog:list' %}">Blog</a></li>
+  </ul>
+{% endblock %}

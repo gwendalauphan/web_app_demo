@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+
+{% block title %}Blog — web_app_demo{% endblock %}
+
+{% block content %}
+  <h1>Blog</h1>
+  {% for post in posts %}
+    <article>
+      <h2><a href="{% url 'blog:detail' post.slug %}">{{ post.title }}</a></h2>
+      <time datetime="{{ post.published_at|date:'c' }}">{{ post.published_at|date:"N j, Y" }}</time>
+      <p>{{ post.content|truncatewords:30 }}</p>
+    </article>
+  {% empty %}
+    <p>No posts yet.</p>
+  {% endfor %}
+{% endblock %}
