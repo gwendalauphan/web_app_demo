@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+
+{% block title %}Home | Sight AI{% endblock %}
+
+{% block content %}
+<section class="hero">
+    <h1>Welcome to Sight AI</h1>
+    <p>A simple Django web application with core informational pages and a blog section.</p>
+    <div class="hero-links">
+        <a class="button" href="{% url 'pages:about' %}">About</a>
+        <a class="button" href="{% url 'pages:contact' %}">Contact</a>
+        <a class="button" href="{% url 'blog:index' %}">Visit the Blog</a>
+    </div>
+</section>
+{% endblock %}
