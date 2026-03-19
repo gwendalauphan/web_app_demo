@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section>
+    <h2>Blog</h2>
+    <ul>
+        {% for post in posts %}
+        <li>
+            <h3>{{ post.title }}</h3>
+            <p>{{ post.summary }}</p>
+            <small>{{ post.published_at|date:"F j, Y" }}</small>
+        </li>
+        {% endfor %}
+    </ul>
+</section>
+{% endblock %}
